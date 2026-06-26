@@ -1,0 +1,7 @@
+interface:
+  display_name: "단계별 번역기"
+  short_description: "사용자 승인으로 한 단계씩 번역"
+  default_prompt: "$human-loop-translator를 사용해서 이 한국어 문장을 단계별로 번역해줘."
+
+policy:
+  allow_implicit_invocation: true
